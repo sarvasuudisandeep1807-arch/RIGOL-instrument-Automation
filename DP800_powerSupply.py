@@ -9,7 +9,7 @@ the results in a CSV file for further analysis.
 
 Requirements:
 
-- Python 3.x
+- Python 3.x 
 - PyVISA library for communication with VISA-compliant instruments
 - NI-VISA drivers installed on your system
 - USB Test and Measurement Device (IVI) driver installed on your system
